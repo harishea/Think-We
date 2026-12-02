@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- ===================== PRIMARY SEO TAGS ===================== -->
-  <title>Think We – #1 Creative Digital Marketing Agency</title>
+  <title>Think We | #1 Creative Digital Marketing Agency</title>
   <meta name="description"
     content="Grow smarter with Think We, a creative digital marketing agency offering result-driven SEO, social media Management, branding, design and video editing">
   <meta name="keywords"
@@ -19,7 +19,7 @@
   <!-- ===================== OPEN GRAPH (Facebook/LinkedIn) ===================== -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://thinkwe.in/">
-  <meta property="og:title" content="Think We – #1 Creative Digital Marketing Agency">
+  <meta property="og:title" content="Think We |#1 Creative Digital Marketing Agency">
   <meta property="og:description"
     content="Grow smarter with Think We, a creative digital marketing agency offering result-driven SEO, social media Management, branding, design and video editing">
   <meta property="og:image" content="https://thinkwe.in/images/logos/logo.jpeg">
@@ -29,14 +29,14 @@
   <!-- ===================== TWITTER CARD ===================== -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@ThinkWe">
-  <meta name="twitter:title" content="Think We – #1 Creative Digital Marketing Agency">
+  <meta name="twitter:title" content="Think We |#1 Creative Digital Marketing Agency">
   <meta name="twitter:description"
     content="Grow smarter with Think We, a creative digital marketing agency offering result-driven SEO, social media Management, branding, design and video editing">
   <meta name="twitter:image" content="https://thinkwe.in/images/logos/logo.jpeg">
 
   <!-- ===================== FAVICON ===================== -->
-  <link rel="shortcut icon" href="images/logos/logo.jpeg" type="image/x-icon">
-  <link rel="apple-touch-icon" href="images/logos/logo.jpeg">
+  <link rel="shortcut icon" href="images/logos/logo.png" type="image/x-icon">
+  <link rel="apple-touch-icon" href="images/logos/logo.png">
 
   <!-- ===================== FONTS ===================== -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -52,7 +52,7 @@
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "Think We",
-    "alternateName": "Think We – #1 Creative Digital Marketing Agency",
+    "alternateName": "Think We |#1 Creative Digital Marketing Agency",
     "description": "Grow smarter with Think We, a creative digital marketing agency offering result-driven SEO, social media Management, branding, design and video editing",
     "url": "https://thinkwe.in/",
     "logo": "https://thinkwe.in/images/logos/logo.jpeg",
@@ -1303,7 +1303,9 @@
 
     .client-logo-link img {
       max-height: 80px;
+      max-width: 220px;
       width: auto;
+      object-fit: contain;
       filter: grayscale(100%) opacity(0.6);
       transition: all 0.3s ease;
     }
@@ -1319,22 +1321,58 @@
       border-top: 1px solid var(--border-color);
     }
 
-    .testimonial-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 30px;
-      margin-top: 3rem;
+    .testimonial-marquee {
+      overflow: hidden;
+      width: 100%;
+      margin-top: 2rem;
+      padding: 16px 0 24px;
+      -webkit-mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent);
+      mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent);
+    }
+
+    .testimonial-track {
+      display: flex;
+      width: max-content;
+      will-change: transform;
+      animation: marqueeLeft 32s linear infinite;
+    }
+
+    .testimonial-marquee:hover .testimonial-track {
+      animation-play-state: paused;
+    }
+
+    .testimonial-group {
+      display: flex;
+      align-items: stretch;
+      gap: 24px;
+      padding-right: 24px;
     }
 
     .testimonial-card {
+      flex: 0 0 380px;
       background: var(--bg-primary);
       border: 1px solid var(--border-color);
       border-radius: 24px;
-      padding: 40px;
+      padding: 36px;
       position: relative;
       transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
       z-index: 1;
       overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    @media (max-width: 767px) {
+      .testimonial-card {
+        flex: 0 0 min(320px, 84vw);
+        padding: 28px;
+      }
+
+      .testimonial-marquee {
+        -webkit-mask-image: linear-gradient(to right, transparent, black 2%, black 98%, transparent);
+        mask-image: linear-gradient(to right, transparent, black 2%, black 98%, transparent);
+      }
     }
 
     .testimonial-card:hover {
@@ -1383,6 +1421,24 @@
       background: var(--bg-secondary);
       padding: 5px;
       border: 1px solid var(--border-color);
+      flex-shrink: 0;
+    }
+
+    .testimonial-avatar-badge {
+      width: 75px;
+      height: 75px;
+      border-radius: 12px;
+      background: rgba(255, 0, 106, 0.08);
+      color: var(--accent);
+      border: 1px solid rgba(255, 0, 106, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.35rem;
+      letter-spacing: 0.5px;
+      flex-shrink: 0;
     }
 
     .author-info h4 {
@@ -1772,7 +1828,7 @@
                 <p>Companies</p>
               </div>
               <div class="col-6 col-md-3 hero-stat-item mb-0">
-                <h3><span class="counter" data-target="100">0</span>%</h3>
+                <h3><span class="counter" data-target="98">0</span>%</h3>
                 <p>Success Rate</p>
               </div>
               <div class="col-6 col-md-3 hero-stat-item mb-0">
@@ -2111,11 +2167,11 @@
                 <ul class="pricing-bullet-list">
                   <li class="pricing-bullet-item">
                     <i class="ph-bold ph-check-circle"></i>
-                    <span><strong>8</strong> Social Media Designs</span>
+                    <span>Social Media Designs</span>
                   </li>
                   <li class="pricing-bullet-item">
                     <i class="ph-bold ph-check-circle"></i>
-                    <span><strong>4</strong> Reels Editing</span>
+                    <span>Reels Editing</span>
                   </li>
                   <li class="pricing-bullet-item">
                     <i class="ph-bold ph-check-circle"></i>
@@ -2156,11 +2212,11 @@
                 <ul class="pricing-bullet-list">
                   <li class="pricing-bullet-item">
                     <i class="ph-bold ph-check-circle"></i>
-                    <span><strong>12</strong> Social Media Designs</span>
+                    <span>Social Media Designs</span>
                   </li>
                   <li class="pricing-bullet-item">
                     <i class="ph-bold ph-check-circle"></i>
-                    <span><strong>6</strong> Reels Editing</span>
+                    <span>Reels Editing</span>
                   </li>
                   <li class="pricing-bullet-item">
                     <i class="ph-bold ph-check-circle"></i>
@@ -2201,11 +2257,11 @@
                 <ul class="pricing-bullet-list">
                   <li class="pricing-bullet-item">
                     <i class="ph-bold ph-check-circle"></i>
-                    <span><strong>16</strong> Social Media Designs</span>
+                    <span>Social Media Designs</span>
                   </li>
                   <li class="pricing-bullet-item">
                     <i class="ph-bold ph-check-circle"></i>
-                    <span><strong>8</strong> Reels Editing</span>
+                    <span>Reels Editing</span>
                   </li>
                   <li class="pricing-bullet-item">
                     <i class="ph-bold ph-check-circle"></i>
@@ -2472,27 +2528,22 @@
   <section class="clients-section gs-reveal" id="clients">
     <div class="container text-center">
       <p class="text-secondary fw-semibold mb-5 text-uppercase" style="letter-spacing: 1px; font-size: 0.85rem;">
-        Trusted by 20+ Companies Across India
+        Trusted by 10+ Companies Across India
       </p>
       <div class="row align-items-center justify-content-center g-4">
-        <div class="col-6 col-md-3">
+        <div class="col-6 col-md-4">
           <a href="#" class="client-logo-link">
-            <img src="images/logos/amgok logo.png" alt="Amgok Logo">
+            <img src="images/logos/Nuada.png" alt="Nuada Logo">
           </a>
         </div>
-        <div class="col-6 col-md-3">
+        <div class="col-6 col-md-4">
           <a href="#" class="client-logo-link">
-            <img src="https://placehold.co/180x60/ffffff/4B5563?text=KleanklubCbe" alt="KleanklubCbe Logo">
+            <img src="images/logos/Anitha Karate.png" alt="Anitha Karate Logo">
           </a>
         </div>
-        <div class="col-6 col-md-3">
+        <div class="col-6 col-md-4">
           <a href="#" class="client-logo-link">
-            <img src="images/logos/Balaji Eco Homes.jpg" alt="Balaji Eco Homes Logo">
-          </a>
-        </div>
-        <div class="col-6 col-md-3">
-          <a href="#" class="client-logo-link">
-            <img src="images/logos/Sri rudhra cars.jpg" alt="Client Logo 4">
+            <img src="images/logos/Sucess code technology.webp" alt="SuccessCode Technologies Logo">
           </a>
         </div>
       </div>
@@ -2503,53 +2554,70 @@
 
   <section class="feedback-section section-padding" id="feedback">
     <div class="container">
-      <div class="text-center gs-reveal mb-5">
+      <div class="text-center gs-reveal mb-4">
         <h2 class="section-title mt-2">Client <span class="text-gradient">Feedback</span></h2>
         <p class="text-secondary section-subtitle">Don't just take our word for it. See what our partners have to say.
         </p>
       </div>
 
-      <div class="testimonial-grid">
+      <div class="testimonial-marquee gs-reveal">
+        <div class="testimonial-track" id="feedback-track">
+          <div class="testimonial-group">
 
-        <div class="testimonial-card gs-reveal">
-          <i class="ph-fill ph-quotes quote-icon"></i>
-          <p class="testimonial-text">"Think We transformed our business strategy. Their expertise helped us increase
-            our market reach by 40% in just 6 months."</p>
-          <div class="testimonial-author">
-            <img src="images/logos/amgok logo.png" alt="Amgok Logo Icon">
-            <div class="author-info">
-              <h4>Amgok</h4>
-              <p>Clothing Brand</p>
+            <div class="testimonial-card">
+              <i class="ph-fill ph-quotes quote-icon"></i>
+              <p class="testimonial-text">"Think We elevated our digital presence with strong branding and result-driven
+                marketing strategies. Working with the team has been seamless and impactful for our growth."</p>
+              <div class="testimonial-author">
+                <img src="images/logos/Nuada.png" alt="Nuada Logo">
+                <div class="author-info">
+                  <h4>Ganesh Kumar</h4>
+                  <p>Founder, Nuada</p>
+                </div>
+              </div>
             </div>
+
+            <div class="testimonial-card">
+              <i class="ph-fill ph-quotes quote-icon"></i>
+              <p class="testimonial-text">"Great website work and eye-catching poster designs from Think We. Everything
+                was cleanly executed and helped present our academy professionally online."</p>
+              <div class="testimonial-author">
+                <img src="images/logos/Anitha Karate.png" alt="Anitha Karate Logo">
+                <div class="author-info">
+                  <h4>Anitha</h4>
+                  <p>Anitha Karate</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <i class="ph-fill ph-quotes quote-icon"></i>
+              <p class="testimonial-text">"Impressive video editing work by the Think We team! The pacing, transitions,
+                and visual polish made our content stand out and engage viewers effectively."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar-badge" aria-hidden="true">AA</div>
+                <div class="author-info">
+                  <h4>Arun</h4>
+                  <p>Athma Gnyani Arun</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <i class="ph-fill ph-quotes quote-icon"></i>
+              <p class="testimonial-text">"Nalla eruku bro! Super satisfied with the creative output, clean execution,
+                and quick turnaround from Think We. Really great working with the team."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar-badge" aria-hidden="true">LM</div>
+                <div class="author-info">
+                  <h4>Manikandan</h4>
+                  <p>Learn With Manikandan</p>
+                </div>
+              </div>
+            </div>
+
           </div>
         </div>
-
-        <div class="testimonial-card gs-reveal">
-          <i class="ph-fill ph-quotes quote-icon"></i>
-          <p class="testimonial-text">"The team provided actionable insights that completely changed how we approach
-            customer acquisition. Our conversion rates are up by 45%."</p>
-          <div class="testimonial-author">
-            <img src="https://placehold.co/100x100/F1F5F9/FF006A?text=KK" alt="KleanklubCbe Logo Icon">
-            <div class="author-info">
-              <h4>Sindhu S</h4>
-              <p>Founder, KleanklubCbe</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card gs-reveal">
-          <i class="ph-fill ph-quotes quote-icon"></i>
-          <p class="testimonial-text">"Working with Think We was game-changing for our business. Their strategic
-            guidance helped us navigate a difficult market transition seamlessly."</p>
-          <div class="testimonial-author">
-            <img src="images/logos/Balaji Eco Homes.jpg" alt="Balaji Eco Homes Logo Icon">
-            <div class="author-info">
-              <h4>Balaji Eco Homes</h4>
-              <p>Building Dream Houses</p>
-            </div>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>
@@ -2558,10 +2626,11 @@
   <section class="faq-section section-padding" id="faq">
     <div class="container">
       <div class="text-center gs-reveal mb-5">
-        <span class="text-accent fw-bold text-uppercase small"
-          style="color: var(--accent); letter-spacing: 1px;">Got Questions?</span>
+        <span class="text-accent fw-bold text-uppercase small" style="color: var(--accent); letter-spacing: 1px;">Got
+          Questions?</span>
         <h2 class="section-title mt-2">Frequently Asked <span class="text-gradient">Questions</span></h2>
-        <p class="text-secondary section-subtitle">Everything you need to know about our services, pricing, and how we help businesses grow online.</p>
+        <p class="text-secondary section-subtitle">Everything you need to know about our services, pricing, and how we
+          help businesses grow online.</p>
       </div>
 
       <div class="faq-list">
@@ -2573,7 +2642,9 @@
           </button>
           <div class="faq-answer-wrapper">
             <div class="faq-answer-inner">
-              <p class="faq-answer">Think We offers a complete range of creative digital solutions, including Digital Marketing, Social Media Management, Graphic Design, Branding, Video Editing, SEO, and Web Development to help businesses grow their online presence.</p>
+              <p class="faq-answer">Think We offers a complete range of creative digital solutions, including Digital
+                Marketing, Social Media Management, Graphic Design, Branding, Video Editing, SEO, and Web Development to
+                help businesses grow their online presence.</p>
             </div>
           </div>
         </div>
@@ -2585,7 +2656,9 @@
           </button>
           <div class="faq-answer-wrapper">
             <div class="faq-answer-inner">
-              <p class="faq-answer">At Think We, we combine creativity, strategy, and technology to deliver solutions that align with your business goals. We focus on building strong brand identities, improving online visibility, and creating meaningful digital experiences.</p>
+              <p class="faq-answer">At Think We, we combine creativity, strategy, and technology to deliver solutions
+                that align with your business goals. We focus on building strong brand identities, improving online
+                visibility, and creating meaningful digital experiences.</p>
             </div>
           </div>
         </div>
@@ -2597,7 +2670,9 @@
           </button>
           <div class="faq-answer-wrapper">
             <div class="faq-answer-inner">
-              <p class="faq-answer">Our pricing depends on your business requirements, project scope, and selected services. We offer affordable and flexible packages designed for startups, small businesses, and growing brands. Contact us for a customized quotation.</p>
+              <p class="faq-answer">Our pricing depends on your business requirements, project scope, and selected
+                services. We offer affordable and flexible packages designed for startups, small businesses, and growing
+                brands. Contact us for a customized quotation.</p>
             </div>
           </div>
         </div>
@@ -2609,7 +2684,9 @@
           </button>
           <div class="faq-answer-wrapper">
             <div class="faq-answer-inner">
-              <p class="faq-answer">Results depend on the strategy and services selected. Paid advertising can generate enquiries relatively quickly, while SEO and organic social media growth generally require consistent effort over several months.</p>
+              <p class="faq-answer">Results depend on the strategy and services selected. Paid advertising can generate
+                enquiries relatively quickly, while SEO and organic social media growth generally require consistent
+                effort over several months.</p>
             </div>
           </div>
         </div>
@@ -2621,7 +2698,8 @@
           </button>
           <div class="faq-answer-wrapper">
             <div class="faq-answer-inner">
-              <p class="faq-answer">Absolutely! We work with startups, entrepreneurs, local businesses, and established brands. Our solutions are designed to support businesses at different stages of growth and budgets.</p>
+              <p class="faq-answer">Absolutely! We work with startups, entrepreneurs, local businesses, and established
+                brands. Our solutions are designed to support businesses at different stages of growth and budgets.</p>
             </div>
           </div>
         </div>
@@ -2633,7 +2711,9 @@
           </button>
           <div class="faq-answer-wrapper">
             <div class="faq-answer-inner">
-              <p class="faq-answer">Yes! You can choose individual services such as graphic design, video editing, SEO, website development, or social media management. We also provide customized packages based on your specific needs.</p>
+              <p class="faq-answer">Yes! You can choose individual services such as graphic design, video editing, SEO,
+                website development, or social media management. We also provide customized packages based on your
+                specific needs.</p>
             </div>
           </div>
         </div>
@@ -2645,7 +2725,9 @@
           </button>
           <div class="faq-answer-wrapper">
             <div class="faq-answer-inner">
-              <p class="faq-answer">Getting started is simple! Contact us through WhatsApp, our website enquiry form, or social media. Share your business goals and requirements, and our team will connect with you to discuss the right digital solution.</p>
+              <p class="faq-answer">Getting started is simple! Contact us through WhatsApp, our website enquiry form, or
+                social media. Share your business goals and requirements, and our team will connect with you to discuss
+                the right digital solution.</p>
             </div>
           </div>
         </div>
@@ -2947,6 +3029,17 @@
         setTimeout(() => { ScrollTrigger.refresh(); }, 380);
       });
     });
+
+    // 8. Infinite Feedback Loop Setup
+    const feedbackTrack = document.getElementById('feedback-track');
+    if (feedbackTrack) {
+      const group = feedbackTrack.querySelector('.testimonial-group');
+      if (group) {
+        const clone = group.cloneNode(true);
+        clone.setAttribute('aria-hidden', 'true');
+        feedbackTrack.appendChild(clone);
+      }
+    }
   </script>
 </body>
 
