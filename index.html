@@ -316,28 +316,24 @@
     }
 
     .navbar-brand {
-      font-weight: 700;
-      font-size: 1.4rem;
-      letter-spacing: -1px;
-      color: var(--text-primary) !important;
+      padding: 0;
+      margin-right: 1rem;
+      line-height: 0;
+      display: inline-flex;
+      align-items: center;
     }
 
-    /* Brand Logo - Clean Normal Version */
-    .brand-think {
-      font-family: 'Space Grotesk', sans-serif;
-      font-weight: 700;
-      color: #FF006A;
-      letter-spacing: -1px;
-      font-size: 1.45rem;
+    .navbar-logo {
+      height: 38px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+      transform: translateY(2px);
+      transition: transform 0.25s ease;
     }
 
-    .brand-we {
-      font-family: 'Space Grotesk', sans-serif;
-      font-weight: 700;
-      color: #111827;
-      letter-spacing: -1px;
-      font-size: 1.45rem;
-      margin-left: 3px;
+    .navbar-brand:hover .navbar-logo {
+      transform: translateY(2px) scale(1.03);
     }
 
 
@@ -1709,6 +1705,19 @@
       border-top: 1px solid var(--border-color);
     }
 
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      line-height: 0;
+    }
+
+    .footer-logo {
+      height: 54px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+
     .footer-link {
       color: var(--text-secondary);
       display: block;
@@ -1772,6 +1781,14 @@
 
       .navbar-custom {
         padding: 10px 16px;
+      }
+
+      .navbar-logo {
+        height: 32px;
+      }
+
+      .footer-logo {
+        height: 46px;
       }
 
       .hero {
@@ -1875,9 +1892,10 @@
   <div class="navbar-wrapper" id="navbar-wrapper">
     <nav class="navbar navbar-expand-lg navbar-custom">
       <div class="container-fluid">
-        <a class="navbar-brand d-inline-flex align-items-center" href="#home"
-          aria-label="Think We – Creative Digital Marketing Agency"><span class="brand-think">Think</span><span
-            class="brand-we">We</span></a>
+        <a class="navbar-brand" href="#home"
+          aria-label="Think We – Creative Digital Marketing Agency">
+          <img src="images/logos/Think We Logo.png" alt="Think We" class="navbar-logo" width="773" height="258">
+        </a>
         <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
           data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
           <i class="ph ph-list fs-2" aria-hidden="true"></i>
@@ -3027,8 +3045,10 @@
     <div class="container">
       <div class="row g-5 mb-5 border-bottom pb-5" style="border-color: var(--border-color) !important;">
         <div class="col-lg-5">
-          <p class="display-font fs-3 mb-4"><span style="color:#FF006A;">Think</span> <span
-              style="color:#111827;">We</span></p>
+          <a href="#home" class="footer-brand mb-4" aria-label="Think We – Creative Digital Marketing Agency">
+            <img src="images/logos/Think We Logo.png" alt="Think We" class="footer-logo" width="773" height="258"
+              loading="lazy">
+          </a>
           <p class="text-secondary mb-4 pe-lg-5">Grow smarter with Think We, the best creative digital marketing agency
             offering result-driven digital marketing services, local SEO services, social media marketing, graphic
             design services, Video Editing Services, and multilingual AI video production.</p>
