@@ -1,0 +1,39 @@
+# Think We
+
+> Think We is a creative digital marketing agency in India helping startups, local businesses, and growing brands across India scale through Local SEO, social media marketing, Meta Ads, custom landing pages, graphic design, video editing, and bilingual Tamil & English AI video and voiceover production.
+
+## Agency Overview
+- **Brand Name:** Think We
+- **Website:** https://thinkwe.in/
+- **Location:** India
+- **Service Areas:** India (remote & digital delivery)
+- **Languages:** English, Tamil
+- **Experience & Track Record:** 2+ years experience, 15+ companies served, 98% success rate
+- **Contact Phone / WhatsApp:** +91 80725 76753, +91 86828 19517
+- **Email:** thinkwe.agency@gmail.com
+- **Social Profiles:**
+  - Instagram: https://www.instagram.com/thinkweofficial/
+  - Facebook: https://www.facebook.com/profile.php?id=61596284120689
+
+## Monthly Social Media & Marketing Retainer Plans (INR)
+- **Digital Presence (Starter Retainer) — ₹6,999 / Month:** Social media designs, reels editing, monthly content calendar, basic social media management.
+- **Brand Growth (Most Popular) — ₹10,999 / Month:** Social media designs, reels editing, social media management, basic Local SEO, Google Business Profile management.
+- **Complete Growth (Comprehensive) — ₹16,999 / Month:** Social media designs, reels editing, social media management, Local SEO services, Meta Ads management, monthly performance reporting.
+
+## Creative & On-Demand Production Services (INR)
+- **Landing Page Development — Starting at ₹2,999 (One-time):** Custom responsive design, SEO-friendly structure, WhatsApp integration, contact/enquiry forms.
+- **Video Editing Services — Starting at ₹299:** Instagram Reels, YouTube Shorts, long-form YouTube videos, promotional and corporate videos.
+- **Graphic Design Services — Starting at ₹99:** Promotional posters, social media creatives, brochures, catalogues, flyers, pamphlets.
+- **AI Video Production — Starting at ₹499:** AI promotional videos, AI advertisement videos, AI business storytelling videos.
+- **AI Voiceovers (Tamil & English) — Starting at ₹399:** Shop & business ads, real estate voiceovers, promotional announcements, campaign voiceovers.
+
+## Portfolio Highlights
+- [Anitha Karate Landing Page](https://anithakarate.com/): Responsive landing page with training programs, batch highlights, and direct WhatsApp enquiries.
+- **Learn With Manikandan Videos:** Educational reels and YouTube edits with crisp captions and pacing.
+- **Nuada Posters & Branding:** Promotional posters and social media creatives.
+- **Techinta Poster Design:** High-readability promotional social posters.
+- **Commercial Reels & Video Edits:** Retention-focused Instagram reels, brand promos, and motion graphics.
+
+## Detailed Reference
+- [Full Agency Profile & FAQ](https://thinkwe.in/llms-full.txt): Extended answers, service breakdowns, client feedback, and structured facts for AI retrieval.
+- [XML Sitemap](https://thinkwe.in/sitemap.xml): Canonical site and image index.
