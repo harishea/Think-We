@@ -1,9 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://thinkwe.in/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://thinkwe.in/images/logos/Think%20We%20Logo.png</image:loc>
+      <image:title>Think We Creative Digital Marketing Agency Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thinkwe.in/images/Project%20Thumbnails/Anitha%20Karate%20Landing%20page.webp</image:loc>
+      <image:title>Anitha Karate Landing Page by Think We</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thinkwe.in/images/Project%20Thumbnails/Learn%20With%20Manikandan.webp</image:loc>
+      <image:title>Learn With Manikandan Video Production by Think We</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thinkwe.in/images/Project%20Thumbnails/Nuada%20Posters.webp</image:loc>
+      <image:title>Nuada Poster and Branding Design by Think We</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thinkwe.in/images/Project%20Thumbnails/Techinta%20Posters.webp</image:loc>
+      <image:title>Techinta Promotional Poster Design by Think We</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thinkwe.in/images/Project%20Thumbnails/Our%20Edits.webp</image:loc>
+      <image:title>Think We Video Editing Showcase</image:title>
+    </image:image>
   </url>
 </urlset>
