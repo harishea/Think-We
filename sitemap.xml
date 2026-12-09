@@ -1,34 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://thinkwe.in/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://thinkwe.in/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://thinkwe.in/" />
     <image:image>
       <image:loc>https://thinkwe.in/images/logos/Think%20We%20Logo.png</image:loc>
       <image:title>Think We Creative Digital Marketing Agency Logo</image:title>
+      <image:caption>Official logo of Think We, a creative digital marketing and Local SEO agency in India</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://thinkwe.in/images/logos/logo.png</image:loc>
+      <image:title>Think We Brand Icon</image:title>
     </image:image>
     <image:image>
       <image:loc>https://thinkwe.in/images/Project%20Thumbnails/Anitha%20Karate%20Landing%20page.webp</image:loc>
       <image:title>Anitha Karate Landing Page by Think We</image:title>
+      <image:caption>Responsive landing page built by Think We for Anitha Karate Academy</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://thinkwe.in/images/Project%20Thumbnails/Learn%20With%20Manikandan.webp</image:loc>
       <image:title>Learn With Manikandan Video Production by Think We</image:title>
+      <image:caption>Educational reels and YouTube video editing for Learn With Manikandan</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://thinkwe.in/images/Project%20Thumbnails/Nuada%20Posters.webp</image:loc>
       <image:title>Nuada Poster and Branding Design by Think We</image:title>
+      <image:caption>Promotional posters and social media creatives designed for Nuada</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://thinkwe.in/images/Project%20Thumbnails/Techinta%20Posters.webp</image:loc>
       <image:title>Techinta Promotional Poster Design by Think We</image:title>
+      <image:caption>Promotional social media poster design created for Techinta</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://thinkwe.in/images/Project%20Thumbnails/Our%20Edits.webp</image:loc>
       <image:title>Think We Video Editing Showcase</image:title>
+      <image:caption>Instagram reels, commercial promos, and motion graphics showcase by Think We</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://thinkwe.in/images/logos/Nuada.png</image:loc>
+      <image:title>Nuada Client Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thinkwe.in/images/logos/Anitha%20Karate.png</image:loc>
+      <image:title>Anitha Karate Client Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thinkwe.in/images/logos/Sucess%20code%20technology.webp</image:loc>
+      <image:title>SuccessCode Technologies Client Logo</image:title>
     </image:image>
   </url>
 </urlset>
