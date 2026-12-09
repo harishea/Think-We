@@ -37,3 +37,4 @@
 ## Detailed Reference
 - [Full Agency Profile & FAQ](https://thinkwe.in/llms-full.txt): Extended answers, service breakdowns, client feedback, and structured facts for AI retrieval.
 - [XML Sitemap](https://thinkwe.in/sitemap.xml): Canonical site and image index.
+
