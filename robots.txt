@@ -49,6 +49,6 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
-Sitemap: https://thinkwe.in/sitemap.xml
-# LLMs Context: https://thinkwe.in/llms.txt
-# Extended LLMs Reference: https://thinkwe.in/llms-full.txt
+Sitemap: https://www.thinkwe.in/sitemap.xml
+# LLMs Context: https://www.thinkwe.in/llms.txt
+# Extended LLMs Reference: https://www.thinkwe.in/llms-full.txt
