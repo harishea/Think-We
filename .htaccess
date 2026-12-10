@@ -1,19 +1,19 @@
-# Enforce canonical HTTPS non-www URL: https://thinkwe.in/
+# Enforce canonical HTTPS www URL: https://www.thinkwe.in/
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # Redirect HTTP (http://thinkwe.in/) to HTTPS without looping behind reverse proxies
+  # Redirect HTTP to HTTPS www without looping behind reverse proxies
   RewriteCond %{HTTPS} !=on
   RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
-  RewriteRule ^ https://thinkwe.in%{REQUEST_URI} [R=301,L]
+  RewriteRule ^ https://www.thinkwe.in%{REQUEST_URI} [R=301,L]
 
-  # Redirect www.thinkwe.in to non-www canonical https://thinkwe.in/
-  RewriteCond %{HTTP_HOST} ^www\.thinkwe\.in$ [NC]
-  RewriteRule ^ https://thinkwe.in%{REQUEST_URI} [R=301,L]
+  # Redirect non-www thinkwe.in to www canonical https://www.thinkwe.in/
+  RewriteCond %{HTTP_HOST} ^thinkwe\.in$ [NC]
+  RewriteRule ^ https://www.thinkwe.in%{REQUEST_URI} [R=301,L]
 
   # Redirect /index.html to canonical /
   RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
-  RewriteRule ^index\.html$ https://thinkwe.in/ [R=301,L]
+  RewriteRule ^index\.html$ https://www.thinkwe.in/ [R=301,L]
 </IfModule>
 
 # Ensure proper MIME types for SEO & AI files
@@ -26,6 +26,6 @@
 # Canonical HTTP Link header for HTML
 <IfModule mod_headers.c>
   <FilesMatch "\.(html|htm)$">
-    Header set Link "<https://thinkwe.in/>; rel=\"canonical\""
+    Header set Link "<https://www.thinkwe.in/>; rel=\"canonical\""
   </FilesMatch>
 </IfModule>
