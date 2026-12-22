@@ -15,12 +15,12 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#FF006A">
   <link rel="canonical" href="https://thinkwe.in/">
-   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PLVNN3R9"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PLVNN3R9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+  </script>
   <!-- ===================== OPEN GRAPH (Facebook/LinkedIn) ===================== -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://thinkwe.in/">
@@ -208,11 +208,17 @@
     }
 
     /* Base Resets */
+    html {
+      overflow-x: hidden;
+      overflow-x: clip;
+    }
+
     body {
       font-family: 'Inter', sans-serif;
       background-color: var(--bg-primary);
       color: var(--text-primary);
       overflow-x: hidden;
+      overflow-x: clip;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -1890,6 +1896,20 @@
       }
     }
 
+    @media (max-width: 767px) {
+      .client-logo-link img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      .client-logo-link img[alt="Anitha Karate Logo"] {
+        max-height: 48px;
+        max-width: calc(100% - 16px);
+        height: auto;
+        margin: 0 auto;
+      }
+    }
+
     @media (hover: none) {
       .client-logo-link img {
         filter: grayscale(0%) opacity(1);
@@ -2747,12 +2767,6 @@
                 decoding="async">
             </div>
           </div>
-          <div class="col-6 col-md-4">
-            <div class="client-logo-link">
-              <img src="images/logos/Sucess code technology.webp" alt="SuccessCode Technologies Logo" width="500"
-                height="500" loading="lazy" decoding="async">
-            </div>
-          </div>
         </div>
       </div>
     </section>
@@ -2934,7 +2948,8 @@
           <div class="faq-item gs-reveal">
             <h3 class="faq-question-heading">
               <button type="button" class="faq-question" aria-expanded="false">
-                <span class="faq-question-title">6. Can I choose individual services instead of a complete package?</span>
+                <span class="faq-question-title">6. Can I choose individual services instead of a complete
+                  package?</span>
                 <span class="faq-toggle-icon" aria-hidden="true"><i class="ph ph-plus"></i></span>
               </button>
             </h3>
@@ -2972,7 +2987,7 @@
 
     <section class="contact-section section-padding" id="contact">
       <div class="container">
-        <div class="row align-items-center g-5">
+        <div class="row align-items-center g-4 g-lg-5">
           <div class="col-lg-5 gs-reveal pe-lg-5">
             <span class="text-accent fw-bold text-uppercase small"
               style="color: var(--accent); letter-spacing: 1px;">Start a project</span>
@@ -3067,7 +3082,7 @@
 
   <footer>
     <div class="container">
-      <div class="row g-5 mb-5 border-bottom pb-5" style="border-color: var(--border-color) !important;">
+      <div class="row g-4 g-lg-5 mb-5 border-bottom pb-5" style="border-color: var(--border-color) !important;">
         <div class="col-lg-5">
           <a href="#home" class="footer-brand mb-4" aria-label="ThinkWe – Creative Digital Marketing Agency">
             <img src="images/logos/Think We Logo.png" alt="ThinkWe" class="footer-logo" width="773" height="258"
